@@ -29,7 +29,7 @@ with open('story.txt', 'r') as file:
             count += 1
 
 print("Number of lines not starting with 'T':", count)
-
+````
 ## Output
 <img width="648" height="431" alt="Screenshot 2026-12-20 222743" src="https://github.com/user-attachments/assets/9d3eff16-6093-42dc-b47e-4b83046429c8" />
 
